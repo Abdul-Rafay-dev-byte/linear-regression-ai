@@ -1,0 +1,1 @@
+This project demonstrates the application of Linear Regression to predict network resource requirements. By analyzing the relationship between the number of concurrent users and total bandwidth consumption (Mbps), this model provides a data-driven approach to infrastructure scaling.
